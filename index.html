@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Profile Card</title>
+  <style>
+    #profileCard{
+      width: 400px;
+      margin: 40px auto;
+      padding: 30px;
+      border: 2px solid #ccc;
+      border-radius: 12px;
+      text-align: center;
+      background-color: white;
+    }
+    #changeImageBtn{
+      margin-top: 7px;
+    }
+    #profileCard.active-status{
+      background-color: purple;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div id="profileCard">
+    <img id="profileImage" src="https://placehold.co/100x100" alt="Profile picture">
+    <h2 id="profileName">John Doe</h2>
+    <p id="profileRole">Software Developer</p>
+    <p id="profileBio">Passionate about coding and learning new technologies.</p>
+    <button id="updateNameBtn">Update Name</button>
+    <button id="updateRoleBtn">Update Role</button>
+    <button id="toggleStatusBtn">Toggle Active Status</button>
+    <button id="changeImageBtn">Change Image</button>
+
+    <!-- extra -->
+     <button id="updateProfileBioBtn">Update Profile Bio</button>
+
+  </div>
+
+
+  <script src="profile.js"></script>
+</body>
+</html>
